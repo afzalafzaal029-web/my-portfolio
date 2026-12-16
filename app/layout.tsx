@@ -35,6 +35,13 @@ export const metadata: Metadata = {
     "Afzaal Hussain",
     "Full-Stack Developer Afzaal Hussain",
     "Pakistan portfolio",
+    "Web Developer Afzaal",
+    "Full-Stack Developer Afzaal Hussain",
+    "AI Developer",
+    "Software Developer",
+    "Next.js Developer",
+    "cpp developer",
+    "TypeScript Developer",
   ],
   authors: [
     { name: "Afzaal Chandio", url: "https://github.com/afzalafzaal029-web" },
@@ -121,18 +128,13 @@ export default function RootLayout({
     description:
       "Afzaal is a full-stack web, app, software & AI developer building fast, scalable websites, custom software, and AI integrations with Next.js & TypeScript.",
     knowsAbout: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "Node.js",
-      "Github",
-      "Git",
-      "Vercel",
-    ],
+  "Next.js", "React", "TypeScript", "Tailwind CSS",
+  "JavaScript", "HTML", "CSS", "Node.js",
+  "Prisma", "PostgreSQL", "SQLite", "Neon",
+  "Capacitor", "Python", "C++", "WordPress", "PHP",
+  "AI API Integration", "OpenAI", "Technical SEO",
+  "Git", "GitHub", "Vercel", "Bash"
+],
   };
 
   return (
