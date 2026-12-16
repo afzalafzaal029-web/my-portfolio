@@ -22,8 +22,7 @@ export default function Page() {
             <span className="text-blue-600">digital products</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-slate-600">
-            I&apos;m Afzaal, a Next.js developer shaping bold ideas into fast,
-            useful websites and applications.
+            I&apos;m Afzaal, a full-stack web, app, software & AI developer shaping bold ideas into fast, useful products.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link href="/about" className={buttonClass}>
