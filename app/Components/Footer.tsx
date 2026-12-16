@@ -50,7 +50,6 @@ const GithubIcon = () => (
 
 const socialLinks = [
   { icon: InstagramIcon, href: "https://www.instagram.com/webdeveloperafzaal/", label: "Instagram" },
-  { icon: WhatsAppIcon, href: "https://wa.me/923103104364", label: "WhatsApp" },
   { icon: LinkedinIcon, href: "https://www.linkedin.com/in/web-and-app-developere/", label: "LinkedIn" },
   { icon: GithubIcon, href: "https://github.com/afzalafzaal029-web/", label: "GitHub" },
 ];
