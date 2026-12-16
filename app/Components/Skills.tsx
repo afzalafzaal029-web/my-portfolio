@@ -7,7 +7,7 @@ const skills = [
   { name: "CSS", src: "/icons/css.png", remicolor: "purple750" },
   { name: "JavaScript", src: "/icons/js.png", remicolor: "yellow" },
   { name: "TypeScript", src: "/icons/typescript.png", remicolor: "blue650" },
-  { name: "React", src: "https://cdn.simpleicons.org/react/61DAFB", remicolor: "cyan" },
+  { name: "AI / LLM", src: "https://api.iconify.design/fluent:sparkle-24-filled.svg?color=%237C3AED", remicolor: "aiPurple" },
    { name: "Next.js", src: "/icons/nextjs.png", remicolor: "black" },
   { name: "Tailwind CSS", src: "/icons/tailwindcss.png", remicolor: "blue" },
    { name: "WordPress", src: "/icons/wordpress.png", remicolor: "blue" },
@@ -47,6 +47,7 @@ const colorMap: Record<string, string> = {
   capBlue: "#119EFF",
   gitRed: "#F05032",
   bashGreen: "#4EAA25",
+  aiPurple: "#7C3AED",
 };
 
 export function Skills() {
