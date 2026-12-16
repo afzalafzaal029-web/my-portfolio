@@ -22,7 +22,7 @@ export default function Page() {
             <span className="text-blue-600">digital products</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-slate-600">
-            I&apos;m Afzaal, a full-stack web, app, software & AI developer shaping bold ideas into fast, useful products.
+            I&apos;m Afzaal, a Senior full-stack web, app, software & AI developer shaping bold ideas into fast, useful products.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link href="/about" className={buttonClass}>
@@ -49,7 +49,7 @@ export default function Page() {
               Featured Projects
             </h2>
             <p className="mt-3 text-slate-600 max-w-2xl mx-auto text-sm md:text-base">
-              A collection of projects I've worked on, showcasing my skills and
+              A collection of professional projects I've worked on, showcasing my skills and
               creativity in building functional and visually appealing
               solutions.
             </p>
