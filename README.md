@@ -45,3 +45,45 @@ This repository contains the source code for my personal portfolio. It showcases
 
 ```bash
 pnpm install
+```
+
+### Development
+
+```bash
+pnpm dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### Production Build
+
+```bash
+pnpm build
+pnpm start
+```
+
+---
+
+## Project Structure
+
+```text
+app/
+├── Components/     # UI components (Skills, Footer, ThemeProvider, etc.)
+├── ...             # App Router pages, layouts, and metadata
+public/             # Static assets (icons, images, manifest)
+store/              # Global state (theme store)
+```
+
+---
+
+## Contact
+
+- Portfolio: [portfolioafzaal.vercel.app](https://portfolioafzaal.vercel.app)
+- GitHub: [@afzalafzaal029-web](https://github.com/afzalafzaal029-web)
+- LinkedIn: [web-and-app-developere](https://www.linkedin.com/in/web-and-app-developere/)
+- WhatsApp: [wa.me/923103104364](https://wa.me/923103104364)
+- Instagram: [@webdeveloperafzaal](https://www.instagram.com/webdeveloperafzaal/)
+
+---
+
+© 2026 Afzaal Chandio. All rights reserved.
