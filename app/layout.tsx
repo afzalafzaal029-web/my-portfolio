@@ -18,11 +18,11 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   metadataBase: new URL("https://portfolioafzaal.vercel.app"),
   title: {
-    default: "Afzaal — Web & App Developer",
-    template: "%s | Afzaal Chandio",
-  },
+  default: "Afzaal — Web, App, Software & AI Developer",
+  template: "%s | Afzaal Chandio",
+},
   description:
-    "Afzaal is a web and app developer creating expressive, high-performance digital experiences with Next.js, TypeScript, and modern UI frameworks.",
+    "Afzaal is a full-stack web, app, software & AI developer building fast, scalable websites, custom software, and AI integrations with Next.js & TypeScript.",
   generator: "Afzaal Chandio",
   keywords: [
     "Dev.Afzaal",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://portfolioafzaal.vercel.app",
     siteName: "Afzaal Chandio — Portfolio",
-    title: "Afzaal — Web & App Developer",
+    title: "Afzaal — Web, App, Software & AI Developer",
     description:
-      "Afzaal is a web and app developer creating expressive, high-performance digital experiences with Next.js and TypeScript.",
+      "Afzaal is a full-stack web, app, software & AI developer building fast, scalable websites, custom software, and AI integrations with Next.js & TypeScript.",
  images: [
       {
         url: "/IMG_20260809_115145.png", // public folder me rakhi hui image ka path
@@ -72,9 +72,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Afzaal — Web & App Developer",
+    title: "Afzaal — Web, App, Software & AI Developer",
     description:
-      "Afzaal is a web and app developer creating expressive, high-performance digital experiences with Next.js and TypeScript.",
+      "Afzaal is a full-stack web, app, software & AI developer building fast, scalable websites, custom software, and AI integrations with Next.js & TypeScript.",
     images: ["/IMG_20260809_115145.png"],
     creator: "@afzaaldev",
     site: "@afzaaldev",
@@ -117,9 +117,9 @@ export default function RootLayout({
       "https://www.linkedin.com/in/web-and-app-developere",
       "https://wa.me/923103104364",
     ],
-    jobTitle: "Web & App Developer",
+    jobTitle: "Web, App, Software & AI Developer",
     description:
-      "Afzaal is a web and app developer creating expressive, high-performance digital experiences with Next.js and TypeScript.",
+      "Afzaal is a full-stack web, app, software & AI developer building fast, scalable websites, custom software, and AI integrations with Next.js & TypeScript.",
     knowsAbout: [
       "Next.js",
       "React",
