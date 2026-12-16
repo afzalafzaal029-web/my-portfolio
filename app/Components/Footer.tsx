@@ -125,20 +125,7 @@ export function Footer() {
               experiences, desktop tools, and AI-powered products.
             </p>
 
-            {/* Availability Badge */}
-            <div
-              className={`mt-5 inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-medium ${
-                isLight
-                  ? "border-emerald-200 bg-emerald-50 text-emerald-700"
-                  : "border-emerald-500/30 bg-emerald-500/10 text-emerald-400"
-              }`}
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
-              </span>
-              Available for new projects
-            </div>
+            
 
             {/* Socials */}
             <div className="mt-6 flex items-center gap-3">
