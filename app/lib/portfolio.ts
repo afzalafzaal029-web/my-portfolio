@@ -15,6 +15,14 @@ export const projects = [
     hostedLink: "https://github.com/afzalafzaal029-web/my-portfolio",
   },
   {
+    title: "Magnirez — Native C++20 / FFmpeg Video Upscaler CLI",
+    description:
+      "A native Windows x64 CLI tool built in C++20 directly on FFmpeg's C libraries for 4K/8K video upscaling with zero subprocess or shell calls. Features hardware-first encoder probing (NVENC, Intel QSV, AMD AMF) with automatic CPU fallback, Lanczos scaling, audio and subtitle pipelines, and atomic output replacement. Backed by a code-verified technical dossier, verified SHA-256 portable releases, and a dedicated Next.js showcase site.",
+    image: "/magnirez.png",
+    href: "https://magnirez.vercel.app",
+    hostedLink: "https://github.com/afzalafzaal029-web/magnirez-web",
+  },
+  {
     title: "Zoya Herbals",
     description:
       "A conversion-focused botanical storefront designed for calm, trustworthy product discovery. Balances clean visual hierarchy with fast browsing, structured product presentation, and a frictionless path from exploration to inquiry.",
@@ -94,12 +102,12 @@ export const projects = [
     href: "https://max-glamour.vercel.app",
     hostedLink: "https://github.com/afzalafzaal029-web/Max-Glamour",
   },
-  {
-    title: "Pakistan Hair Salon",
-    description:
-      "A premium grooming and salon website designed around confidence, clear service communication, and effortless appointment scheduling.",
-    image: "/pakistan-hair-saloon.png",
-    href: "https://pakistan-hair-saloon.vercel.app",
-    hostedLink: "https://github.com/afzalafzaal029-web/Pakistan-Hair-Saloon",
-  },
+  // {
+  //   title: "Pakistan Hair Salon",
+  //   description:
+  //     "A premium grooming and salon website designed around confidence, clear service communication, and effortless appointment scheduling.",
+  //   image: "/pakistan-hair-saloon.png",
+  //   href: "https://pakistan-hair-saloon.vercel.app",
+  //   hostedLink: "https://github.com/afzalafzaal029-web/Pakistan-Hair-Saloon",
+  // },
 ] as const;
